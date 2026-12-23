@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">MY PORTFOLIO</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="games.html">Games</a>
+        <a href="network.html">Network</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <header class="hero">
+        <span>GET IN TOUCH</span>
+        <h1>Contact Me</h1>
+        <p>Feel free to contact me through the platforms below.</p>
+    </header>
+
+    <section class="section">
+        <h2>Contact Information</h2>
+
+        <div class="contact-grid">
+            <a class="contact-card" href="https://wa.me/60196886217" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">💬</div>
+                <h3>WhatsApp</h3>
+                <p>Send me a WhatsApp message.</p>
+            </a>
+
+            <a class="contact-card" href="https://discord.gg/htZmWP4KtW" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">🎮</div>
+                <h3>Discord</h3>
+                <p>Connect with me on Discord.</p>
+            </a>
+
+            <a class="contact-card" href="https://www.instagram.com/mxhrz_" target="_blank" rel="noopener noreferrer">
+                <div class="contact-icon">📷</div>
+                <h3>Instagram</h3>
+                <p>Follow my Instagram profile.</p>
+            </a>
+
+            <a class="contact-card" href="mailto:mxhrz08@gmail.com">
+                <div class="contact-icon">✉️</div>
+                <h3>Email</h3>
+                <p>Send me an email.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="feedback-box">
+            <h2>Send Me a Message</h2>
+            <p>Write your message below. It will open in WhatsApp when you press Send.</p>
+
+            <form id="feedback-form">
+                <label for="visitor-name">Your Name</label>
+                <input type="text" id="visitor-name" placeholder="Enter your name" required>
+
+                <label for="visitor-message">Your Message</label>
+                <textarea id="visitor-message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                <button type="submit" class="btn">Send via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Adlin Mukhriz | Contact</p>
+</footer>
+
+<script>
+document.getElementById("feedback-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("visitor-name").value.trim();
+    const message = document.getElementById("visitor-message").value.trim();
+
+    if (!name || !message) {
+        alert("Please fill in all fields.");
+        return;
+    }
+
+    const phoneNumber = "60196886217";
+    const text = "Hello Adlin!%0A%0AName: " +
+        encodeURIComponent(name) +
+        "%0AMessage: " +
+        encodeURIComponent(message);
+
+    window.open("https://wa.me/" + phoneNumber + "?text=" + text, "_blank");
+});
+</script>
+
+</body>
+</html>

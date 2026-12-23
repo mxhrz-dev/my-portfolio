@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games | My Portfolio</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">MY PORTFOLIO</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="games.html" class="active">Games</a>
+        <a href="network.html">Network</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <header class="hero">
+        <span class="tag">MY GAMING PROJECT</span>
+        <h1>NEGARA ASY</h1>
+        <p>A Minecraft multiplayer server project managed and developed by me.</p>
+        <a class="btn" href="#server">Explore Server</a>
+    </header>
+
+    <section id="server" class="section">
+        <h2>About The Server</h2>
+        <div class="server-box">
+            <div>
+                <h3>Welcome to NEGARA ASY</h3>
+                <p>
+                    NEGARA ASY is a Minecraft multiplayer server project
+                    featuring different gameplay experiences. The server
+                    is built to provide players with a place to explore,
+                    play and enjoy Minecraft together.
+                </p>
+                <p class="address">Server IP: play.negaraasy.online</p>
+                <button class="btn" onclick="copyIP()">Copy Server IP</button>
+                <span id="copy-message"></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Available Game Modes</h2>
+        <div class="game-grid">
+            <article class="game-card">
+                <div class="game-icon">🌲</div>
+                <h3>Vanilla</h3>
+                <p>Enjoy the classic Minecraft survival experience.</p>
+            </article>
+
+            <article class="game-card">
+                <div class="game-icon">🏃</div>
+                <h3>Parkour</h3>
+                <p>Test your movement skills and complete parkour challenges.</p>
+            </article>
+
+            <article class="game-card">
+                <div class="game-icon">⚔️</div>
+                <h3>RPG</h3>
+                <p>Explore an adventure-based Minecraft experience.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Join The Server</h2>
+        <div class="join-box">
+            <p>Ready to play? Open Minecraft and connect using the server address below.</p>
+            <h3>play.negaraasy.online</h3>
+            <p>Java Edition</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Adlin Mukhriz | NEGARA ASY</p>
+</footer>
+
+<script>
+function copyIP() {
+    navigator.clipboard.writeText("play.negaraasy.online");
+    document.getElementById("copy-message").textContent = "Server IP copied!";
+}
+</script>
+
+</body>
+</html>

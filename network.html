@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network | My Portfolio</title>
+    <link rel="stylesheet" href="network.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-logo">MY PORTFOLIO</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="games.html">Games</a>
+        <a href="network.html" class="active">Network</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <header class="hero">
+        <span>SERVER INFRASTRUCTURE</span>
+        <h1>NETWORK & SERVER</h1>
+        <p>A look into my self-hosted Minecraft server infrastructure.</p>
+    </header>
+
+    <section class="section">
+        <h2>Server Hardware</h2>
+        <div class="spec-grid">
+            <div class="spec-card">
+                <span>Computer</span>
+                <h3>HP EliteDesk 705 G3 SFF</h3>
+            </div>
+            <div class="spec-card">
+                <span>Processor</span>
+                <h3>AMD PRO A12-9800</h3>
+            </div>
+            <div class="spec-card">
+                <span>Memory</span>
+                <h3>16 GB DDR4</h3>
+            </div>
+            <div class="spec-card">
+                <span>Operating System</span>
+                <h3>Ubuntu Server 24.04 LTS</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Server Architecture</h2>
+        <p class="description">
+            The Minecraft network uses Velocity as a proxy to connect
+            players to different backend servers.
+        </p>
+
+        <div class="architecture">
+            <div class="node main-node">
+                <span>PLAYER CONNECTION</span>
+                <h3>Minecraft Client</h3>
+                <p>Java / Bedrock</p>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="node proxy-node">
+                <span>PROXY SERVER</span>
+                <h3>Velocity</h3>
+                <p>Port 25565</p>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="backend-grid">
+                <div class="node">
+                    <span>BACKEND 01</span>
+                    <h3>Lobby</h3>
+                    <p>Port 25566</p>
+                </div>
+                <div class="node">
+                    <span>BACKEND 02</span>
+                    <h3>Vanilla</h3>
+                    <p>Port 25567</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Network Ports</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Port</th>
+                        <th>Protocol</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Velocity Proxy</td><td>25565</td><td>TCP</td></tr>
+                    <tr><td>Lobby</td><td>25566</td><td>TCP</td></tr>
+                    <tr><td>Vanilla</td><td>25567</td><td>TCP</td></tr>
+                    <tr><td>Geyser Bedrock</td><td>19132</td><td>UDP</td></tr>
+                    <tr><td>Lobby Voice Chat</td><td>24454</td><td>UDP</td></tr>
+                    <tr><td>Vanilla Voice Chat</td><td>24455</td><td>UDP</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Software & Infrastructure</h2>
+        <div class="software-grid">
+            <div class="software-card">
+                <h3>Ubuntu Server</h3>
+                <p>Linux operating system used to host and manage the server.</p>
+            </div>
+            <div class="software-card">
+                <h3>Velocity</h3>
+                <p>Proxy software that connects players to backend servers.</p>
+            </div>
+            <div class="software-card">
+                <h3>Paper</h3>
+                <p>Minecraft server software used for the backend servers.</p>
+            </div>
+            <div class="software-card">
+                <h3>Systemd</h3>
+                <p>Used to manage server services on Ubuntu.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Adlin Mukhriz | Network Infrastructure</p>
+</footer>
+
+</body>
+</html>
