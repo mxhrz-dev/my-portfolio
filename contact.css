@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -7,15 +6,15 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f3f6fa;
-    color: #263445;
-    line-height: 1.6;
+    background: #f4f7fb;
+    color: #172b45;
 }
 
+/* Navigation */
 .navbar {
-    background: #102b50;
+    background: #102B50;
     color: white;
-    padding: 18px 8%;
+    padding: 18px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -27,214 +26,334 @@ body {
     font-size: 19px;
     font-weight: bold;
     letter-spacing: 2px;
+    white-space: nowrap;
 }
 
 .nav-links {
     display: flex;
-    gap: 22px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
 .nav-links a {
     color: #dce8f5;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #65c7ff;
+    color: #65C7FF;
 }
 
-.container {
-    width: 85%;
-    max-width: 1150px;
-    margin: 40px auto;
+/* Main Container */
+.contact-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
 }
 
-.hero {
-    background: linear-gradient(135deg, #102b50, #2874a6);
-    color: white;
-    padding: 60px 25px;
+/* Header */
+.contact-header {
     text-align: center;
-    border-radius: 18px;
+    max-width: 650px;
+    margin: 0 auto 45px;
 }
 
-.hero span {
-    color: #8ed8ff;
-    font-size: 12px;
+.subtitle {
+    color: #398ACB;
+    font-size: 13px;
     font-weight: bold;
     letter-spacing: 3px;
+    margin-bottom: 12px;
 }
 
-.hero h1 {
-    font-size: 38px;
-    margin: 12px 0;
+.contact-header h1 {
+    font-size: 42px;
+    color: #102B50;
+    margin-bottom: 15px;
 }
 
-.hero p {
-    color: #dce8f5;
+.contact-header p:last-child {
+    color: #65758b;
+    line-height: 1.7;
+    font-size: 15px;
 }
 
-.section {
-    margin-top: 50px;
-}
-
-.section > h2 {
-    color: #102b50;
-    margin-bottom: 20px;
-}
-
+/* Social Media Grid */
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 65px;
 }
 
+/* Contact Cards */
 .contact-card {
-    display: block;
     background: white;
-    padding: 25px 18px;
-    text-align: center;
     text-decoration: none;
-    color: inherit;
-    border-radius: 14px;
-    border-bottom: 4px solid #2874a6;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 15px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 5px 18px rgba(16, 43, 80, 0.06);
     transition: 0.3s;
 }
 
 .contact-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(16, 43, 80, 0.12);
+    border-color: #65C7FF;
 }
 
-.contact-icon {
-    font-size: 32px;
-    margin-bottom: 10px;
+.contact-card img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    margin-bottom: 18px;
 }
 
 .contact-card h3 {
-    color: #183c60;
-    margin-bottom: 7px;
+    color: #102B50;
+    font-size: 18px;
+    margin-bottom: 9px;
 }
 
 .contact-card p {
-    color: #718096;
+    color: #7b899b;
     font-size: 13px;
 }
 
-.feedback-box {
+/* Message Section */
+.message-section {
+    background: white;
     max-width: 750px;
     margin: auto;
-    background: white;
-    padding: 35px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(16, 43, 80, 0.07);
 }
 
-.feedback-box h2 {
-    color: #102b50;
-    margin-bottom: 8px;
+.message-section h2 {
+    color: #102B50;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 12px;
 }
 
-.feedback-box > p {
-    color: #718096;
-    margin-bottom: 25px;
+.message-section > p {
+    text-align: center;
+    color: #7b899b;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
 }
 
-form {
+/* Form */
+#contactForm {
     display: flex;
     flex-direction: column;
+    gap: 18px;
 }
 
-label {
-    color: #183c60;
-    font-weight: bold;
-    margin: 12px 0 7px;
-    font-size: 14px;
-}
-
-input,
-textarea {
+#contactForm input,
+#contactForm textarea {
     width: 100%;
-    padding: 13px;
-    border: 1px solid #d5dfe9;
-    border-radius: 8px;
+    padding: 15px;
+    border: 1px solid #dce5ef;
+    border-radius: 9px;
+    background: #f8fafd;
     font-family: Arial, sans-serif;
     font-size: 14px;
     outline: none;
+    transition: 0.3s;
 }
 
-input:focus,
-textarea:focus {
-    border-color: #2874a6;
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #398ACB;
+    background: white;
 }
 
-textarea {
+#contactForm textarea {
     resize: vertical;
 }
 
-.btn {
-    margin-top: 20px;
-    padding: 13px 20px;
-    border: none;
-    border-radius: 8px;
-    background: #2874a6;
+#contactForm button {
+    background: #102B50;
     color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
 }
 
-.btn:hover {
-    background: #102b50;
+#contactForm button:hover {
+    background: #398ACB;
+    transform: translateY(-2px);
 }
 
-.footer {
-    background: #102b50;
+/* Footer */
+footer {
+    background: #102B50;
     color: #dce8f5;
     text-align: center;
-    padding: 25px;
-    margin-top: 60px;
+    padding: 25px 15px;
+    margin-top: 70px;
     font-size: 13px;
+    line-height: 1.8;
 }
 
-@media (max-width: 850px) {
+/* Tablet */
+@media (max-width: 900px) {
+
+    .navbar {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
+/* Mobile */
 @media (max-width: 600px) {
-    .navbar {
-        flex-direction: column;
-        text-align: center;
-    }
 
     .nav-links {
-        justify-content: center;
-        gap: 13px;
+        gap: 12px;
     }
 
     .nav-links a {
         font-size: 12px;
     }
 
-    .container {
-        width: 92%;
-        margin: 25px auto;
+    .contact-container {
+        margin: 40px auto;
     }
 
-    .hero h1 {
-        font-size: 30px;
+    .contact-header h1 {
+        font-size: 34px;
     }
 
     .contact-grid {
         grid-template-columns: 1fr;
     }
 
-    .feedback-box {
-        padding: 22px;
+    .message-section {
+        padding: 25px 20px;
+    }
+
+    .message-section h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* =====================================
+   CONSISTENT NAVIGATION - ALL PAGES
+   ===================================== */
+.navbar {
+    width: 100%;
+    height: 75px;
+    min-height: 75px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+    background: linear-gradient(100deg, #071A33, #102B50, #174477);
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.nav-logo,
+.navbar .logo {
+    flex-shrink: 0;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    flex-wrap: nowrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.nav-links a {
+    display: inline-block;
+    flex-shrink: 0;
+    color: #DCE8F5;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #65C7FF;
+}
+
+@media (max-width: 1050px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        padding: 18px 4%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 15px;
+        gap: 15px;
+    }
+
+    .nav-logo,
+    .navbar .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        gap: 12px 16px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
     }
 }
