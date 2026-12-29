@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games | My Portfolio</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">MY PORTFOLIO</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="my_first_page.html">First Page</a>
+            <a href="profile.html">Profile</a>
+            <a href="games.html" class="active">Games</a>
+            <a href="network.html">Network</a>
+            <a href="contact.html">Contact</a>
+            <a href="responsive_cards.html">Gallery</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">MY GAMING PROJECT</p>
+            <h1>NEGARA <span>ASY</span></h1>
+            <p class="hero-description">
+                Explore, survive and create your own adventure
+                in my Minecraft multiplayer server.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#gamemodes" class="btn primary-btn">Explore Games</a>
+                <a href="https://discord.gg/htZmWP4KtW"
+                   class="btn secondary-btn">Server Address</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="intro section">
+        <div class="intro-text">
+            <p class="section-label">ABOUT THE SERVER</p>
+            <h2>Welcome to <span>NEGARA ASY</span></h2>
+            <p>
+                NEGARA ASY is a Minecraft multiplayer server project
+                that provides different gaming experiences for players.
+                From survival adventures to challenging parkour maps
+                and exciting RPG experiences, everyone can find
+                something to enjoy.
+            </p>
+
+            <div class="server-address">
+                <span>SERVER IP</span>
+                <strong>play.negaraasy.online</strong>
+            </div>
+        </div>
+
+        <div class="intro-image">
+            <img src="img/game-server.jpg" alt="Minecraft Server">
+        </div>
+    </section>
+
+    <section class="section game-modes" id="gamemodes">
+        <div class="section-heading">
+            <p class="section-label">WHAT YOU CAN PLAY</p>
+            <h2>Game <span>Modes</span></h2>
+            <p>Choose your adventure and start playing.</p>
+        </div>
+
+        <div class="mode-grid">
+            <div class="mode-card">
+                <img src="img/vanilla.jpg" alt="Minecraft Vanilla">
+                <div class="mode-content">
+                    <h3>Vanilla Survival</h3>
+                    <p>
+                        Explore the world, collect resources,
+                        build your own base and survive.
+                    </p>
+                    <span class="mode-tag">SURVIVAL</span>
+                </div>
+            </div>
+
+            <div class="mode-card">
+                <img src="img/parkour.jpg" alt="Minecraft Parkour">
+                <div class="mode-content">
+                    <h3>Parkour</h3>
+                    <p>
+                        Test your movement skills and complete
+                        challenging parkour courses.
+                    </p>
+                    <span class="mode-tag">CHALLENGE</span>
+                </div>
+            </div>
+
+            <div class="mode-card">
+                <img src="img/rpg.jpg" alt="Minecraft RPG">
+                <div class="mode-content">
+                    <h3>RPG Adventure</h3>
+                    <p>
+                        Discover new places, explore adventures
+                        and experience an RPG world.
+                    </p>
+                    <span class="mode-tag">ADVENTURE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="showcase section">
+        <div class="section-heading">
+            <p class="section-label">EXPLORE THE WORLD</p>
+            <h2>Server <span>Showcase</span></h2>
+            <p>A closer look at the Minecraft world.</p>
+        </div>
+
+        <div class="showcase-grid">
+            <div class="showcase-item large">
+                <img src="img/showcase-1.jpg" alt="Minecraft Server Lobby">
+                <div class="image-caption">Server Lobby</div>
+            </div>
+
+            <div class="showcase-item">
+                <img src="img/showcase-2.jpg" alt="Minecraft Building">
+                <div class="image-caption">Architecture</div>
+            </div>
+
+            <div class="showcase-item">
+                <img src="img/showcase-3.jpg" alt="Minecraft Landscape">
+                <div class="image-caption">World Exploration</div>
+            </div>
+
+            <div class="showcase-item">
+                <img src="img/showcase-4.jpg" alt="Minecraft Survival Base">
+                <div class="image-caption">Survival Base</div>
+            </div>
+
+            <div class="showcase-item">
+                <img src="img/showcase-5.jpg" alt="Minecraft Gameplay">
+                <div class="image-caption">Gameplay</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gallery-section">
+        <div class="section-heading">
+            <p class="section-label">SCREENSHOTS</p>
+            <h2>Minecraft <span>Gallery</span></h2>
+            <p>Some moments and views from the Minecraft world.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="img/minecraft-1.jpg" alt="Minecraft Screenshot">
+            <img src="img/minecraft-2.jpg" alt="Minecraft Screenshot">
+            <img src="img/minecraft-3.jpg" alt="Minecraft Screenshot">
+            <img src="img/minecraft-4.jpg" alt="Minecraft Screenshot">
+            <img src="img/minecraft-5.jpg" alt="Minecraft Screenshot">
+            <img src="img/minecraft-6.jpg" alt="Minecraft Screenshot">
+        </div>
+    </section>
+
+    <section class="join-section">
+        <div class="join-content">
+            <p class="section-label">READY TO PLAY?</p>
+            <h2>Join <span>NEGARA ASY</span></h2>
+            <p>
+                Start your Minecraft adventure with us.
+                Connect to the server and explore the world.
+            </p>
+
+            <div class="join-address">play.negaraasy.online</div>
+
+            <button class="join-btn" onclick="copyIP()">
+                Copy Server IP
+            </button>
+            <p class="copy-message" id="copyMessage"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | NEGARA ASY</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img id="lightboxImage" src="" alt="Expanded Minecraft Screenshot">
+    </div>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText("play.negaraasy.online")
+                .then(() => {
+                    document.getElementById("copyMessage").textContent =
+                        "Server IP copied successfully!";
+                })
+                .catch(() => {
+                    document.getElementById("copyMessage").textContent =
+                        "Unable to copy. Please copy the address manually.";
+                });
+        }
+
+        const images = document.querySelectorAll(
+            ".showcase-item img, .gallery-grid img"
+        );
+
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+
+        images.forEach(image => {
+            image.addEventListener("click", () => {
+                lightbox.style.display = "flex";
+                lightboxImage.src = image.src;
+            });
+        });
+
+        function closeLightbox() {
+            lightbox.style.display = "none";
+        }
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") closeLightbox();
+        });
+    </script>
+
+</body>
+</html>
