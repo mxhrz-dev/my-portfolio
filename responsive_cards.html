@@ -4,148 +4,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Favourite Things</title>
-    <link rel="stylesheet" href="responsive_cards.css">
+    <title>Gallery | My Portfolio</title>
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="navigation.css">
 </head>
-
 <body>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-logo">MY PORTFOLIO</div>
+<nav class="navbar">
+    <div class="nav-logo">MY PORTFOLIO</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="my_first_page.html">First Page</a>
+        <a href="profile.html">Profile</a>
+        <a href="games.html">Games</a>
+        <a href="network.html">Network</a>
+        <a href="contact.html">Contact</a>
+        <a href="responsive_cards.html" class="active">Gallery</a>
+    </div>
+</nav>
 
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="profile.html">My Profile</a>
-            <a href="responsive_cards.html" class="active">Responsive Cards</a>
+<main class="container">
+
+    <header class="hero">
+        <span>MY COLLECTION</span>
+        <h1>Photo Gallery</h1>
+        <p>A collection of my favourite moments, projects and interests.</p>
+    </header>
+
+    <section class="section">
+        <h2>My Photos</h2>
+        <p class="description">Click on any image to view it in a larger size.</p>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/gallery-1.jpg" alt="Gallery photo 1" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/gallery-2.jpg" alt="Gallery photo 2" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/gallery-3.jpg" alt="Gallery photo 3" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/gallery-4.jpg" alt="Gallery photo 4" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/gallery-5.jpg" alt="Gallery photo 5" onclick="openLightbox(this)">
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/gallery-6.jpg" alt="Gallery photo 6" onclick="openLightbox(this)">
+            </div>
         </div>
-    </nav>
+    </section>
 
-    <main class="container">
+</main>
 
-        <!-- Page Header -->
-        <section class="page-header">
-            <span class="header-label">EXPLORE MY INTERESTS</span>
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="close-btn" aria-label="Close">&times;</button>
+    <img id="lightbox-image" src="" alt="Expanded gallery photo">
+</div>
 
-            <h1>My Favourite Things</h1>
+<footer class="footer">
+    <p>© 2026 Adlin Mukhriz | Photo Gallery</p>
+</footer>
 
-            <p>
-                Discover the things I enjoy doing in my free time.
-            </p>
-        </section>
+<script>
+function openLightbox(image) {
+    document.getElementById("lightbox-image").src = image.src;
+    document.getElementById("lightbox").classList.add("show");
+}
 
-        <!-- Cards -->
-        <section class="cards-grid">
+function closeLightbox() {
+    document.getElementById("lightbox").classList.remove("show");
+}
 
-            <!-- Card 1 -->
-            <article class="interest-card">
-
-                <div class="card-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800"
-                        alt="Computer gaming">
-                    <span class="card-number">01</span>
-                </div>
-
-                <div class="card-content">
-                    <span class="card-category">ENTERTAINMENT</span>
-
-                    <h2>Gaming</h2>
-
-                    <p>
-                        Gaming is one of my favourite hobbies.
-                        It helps me relax, have fun and improve
-                        my problem-solving skills.
-                    </p>
-
-                    <div class="card-footer">
-                        <span>My Hobby</span>
-                        <span>🎮</span>
-                    </div>
-                </div>
-
-            </article>
-
-            <!-- Card 2 -->
-            <article class="interest-card">
-
-                <div class="card-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"
-                        alt="Computer technology">
-                    <span class="card-number">02</span>
-                </div>
-
-                <div class="card-content">
-                    <span class="card-category">LEARNING</span>
-
-                    <h2>Technology</h2>
-
-                    <p>
-                        I enjoy learning about computers,
-                        programming and the latest technology
-                        to improve my knowledge.
-                    </p>
-
-                    <div class="card-footer">
-                        <span>My Interest</span>
-                        <span>💻</span>
-                    </div>
-                </div>
-
-            </article>
-
-            <!-- Card 3 -->
-            <article class="interest-card">
-
-                <div class="card-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800"
-                        alt="Digital camera photography">
-                    <span class="card-number">03</span>
-                </div>
-
-                <div class="card-content">
-                    <span class="card-category">CREATIVITY</span>
-
-                    <h2>Photography</h2>
-
-                    <p>
-                        Photography allows me to capture
-                        beautiful moments and express my
-                        creativity through pictures.
-                    </p>
-
-                    <div class="card-footer">
-                        <span>My Interest</span>
-                        <span>📷</span>
-                    </div>
-                </div>
-
-            </article>
-
-        </section>
-
-        <!-- Bottom Message -->
-        <section class="bottom-message">
-            <h2>Explore What I Love</h2>
-            <p>
-                These interests inspire me to learn,
-                create and explore new experiences.
-            </p>
-
-            <a href="profile.html" class="btn-primary">
-                View My Profile
-            </a>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>© 2026 My Favourite Things</p>
-        <p>Designed with HTML & CSS</p>
-    </footer>
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeLightbox();
+    }
+});
+</script>
 
 </body>
 </html>
